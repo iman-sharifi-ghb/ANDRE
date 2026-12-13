@@ -423,10 +423,10 @@ ANDRE/
 If you use ANDRE in your research, please cite:
 
 ```bibtex
-@article{ANDRE2026,
-  title={ANDRE: Adaptive Neural-symbolic Differentiable Rule Engine},
-  author={Your Name et al.},
-  journal={Conference/Journal Name},
+@article{sharifi2026andre,
+  title={ANDRE: An Attention-based Neuro-symbolic Differentiable Rule Extractor for Inductive Logic Programming},
+  author={Sharifi, Iman and Wei, Peng and Fallah, Saber},
+  journal={arXiv preprint arXiv:2605.04193},
   year={2026}
 }
 ```
